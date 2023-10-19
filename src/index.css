@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .btn {
+    @apply py-[1.3rem] px-[2.1rem] font-medium leading-[0] rounded-full;
+  }
+  .btn-dark {
+    @apply bg-black_c-500 text-white;
+  }
+  .active {
+    @apply text-primary hover:after:w-full;
+  }
+  .section-padding {
+    @apply pl-4 sm:px-16 lg:px-20 xl:px-[0px] xl:pr-[28px];
+  }
+  .section-padding2 {
+    @apply sm:px-16 lg:px-20 xl:px-44 px-3;
+  }
+  .progress_gradient {
+    background: linear-gradient(90deg, #2697ff 3.45%, #86c5ff 97.7%);
+  }
+  .button_gradient {
+    background: linear-gradient(
+      97deg,
+      #1b5996 -5.05%,
+      rgba(1, 160, 204, 0.35) 125.07%
+    );
+  }
+  .font-inter {
+    font-family: Inter;
+  }
+  .font-rubik {
+    font-family: Rubik;
+  }
+  .active {
+    @apply before:absolute before:bottom-0 before:h-[2px] before:w-[80%] before:bg-primary before:right-1/2 before:translate-x-1/2 cursor-pointer;
+  }
+  /* Hide scrollbar for Chrome, Safari and Opera */
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Hide scrollbar for IE, Edge and Firefox */
+  .hide-scrollbar {
+    -ms-overflow-style: none; /* IE and Edge */
+    scrollbar-width: none; /* Firefox */
+  }
+}
